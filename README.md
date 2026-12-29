@@ -2,6 +2,9 @@
 
 Complete multi-page customer storefront + Supabase backend + secure admin area.
 
+[![Architecture diagram of prottoynishan11/velush-demo](https://gitdiagram.com/prottoynishan11/velush-demo/diagram.png)](https://gitdiagram.com/prottoynishan11/velush-demo?utm_source=readme&utm_medium=picture)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/prottoynishan11/velush-demo?utm_source=readme&utm_medium=badge)
+
 ## Preview architecture
 - GitHub Pages: static client preview only.
 - Supabase: database, Auth, Storage, Edge Functions.
